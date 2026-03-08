@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>50 Game Online</title>
+
+<style>
+body{
+font-family: Arial, sans-serif;
+background:#111;
+color:white;
+text-align:center;
+margin:0;
+}
+
+header{
+background:#222;
+padding:20px;
+font-size:30px;
+}
+
+.container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:15px;
+padding:20px;
+}
+
+.game{
+background:#1e1e1e;
+padding:15px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.5);
+}
+
+button{
+margin-top:10px;
+padding:8px 12px;
+border:none;
+border-radius:5px;
+background:#00aaff;
+color:white;
+cursor:pointer;
+}
+
+button:hover{
+background:#0088cc;
+}
+</style>
+</head>
+
+<body>
+
+<header>🎮 Kumpulan 50 Game Online</header>
+
+<div class="container">
+
+<!-- Game List -->
+
+<script>
+const games = [
+["Flappy Bird","https://flappybird.io"],
+["Chrome Dino","https://chromedino.com"],
+["Snake","https://playsnake.org"],
+["2048","https://play2048.co"],
+["Tetris","https://tetris.com/play-tetris"],
+["Pacman","https://pacman.live"],
+["Minesweeper","https://minesweeper.online"],
+["Sudoku","https://sudoku.com"],
+["Solitaire","https://solitr.com"],
+["Chess","https://chess.com/play/computer"],
+
+["Slither.io","https://slither.io"],
+["Agar.io","https://agar.io"],
+["Krunker","https://krunker.io"],
+["Shell Shockers","https://shellshock.io"],
+["ZombsRoyale","https://zombsroyale.io"],
+["Paper.io","https://paper-io.com"],
+["Hole.io","https://hole-io.com"],
+["Little Alchemy","https://littlealchemy2.com"],
+["Cookie Clicker","https://orteil.dashnet.org/cookieclicker"],
+["Geometry Dash","https://geometrydash.io"],
+
+["Basketball Stars","https://basketballstars.io"],
+["Moto X3M","https://motox3m.net"],
+["Stickman Hook","https://stickmanhook.io"],
+["Run 3","https://run3.io"],
+["Subway Surfers","https://subwaysurfersgame.io"],
+["Temple Run","https://templerun.io"],
+["Crossy Road","https://crossyroadgame.io"],
+["Drift Hunters","https://drifthunters.io"],
+["Madalin Stunt Cars","https://madalin-cars.com"],
+["Drive Mad","https://drivemad.io"],
+
+["Fireboy and Watergirl","https://fireboyandwatergirl.io"],
+["Tank Trouble","https://tanktrouble.com"],
+["Among Us Online","https://amongus-online.net"],
+["Cut The Rope","https://cuttherope.ie"],
+["Angry Birds","https://angrybirds.play"],
+["Fruit Ninja","https://fruitninja.play"],
+["Doodle Jump","https://doodlejump.io"],
+["Helix Jump","https://helixjump.io"],
+["Stack Ball","https://stackball.io"],
+["Slope","https://slopegame.io"],
+
+["Idle Breakout","https://idlebreakout.com"],
+["Happy Wheels","https://totaljerkface.com/happy_wheels"],
+["Vex 5","https://vex5.io"],
+["Vex 6","https://vex6.io"],
+["Vex 7","https://vex7.io"],
+["Duck Life","https://ducklife.io"],
+["Bloons Tower Defense","https://bloonstd.io"],
+["Bad Ice Cream","https://badicecream.io"],
+["Stick War","https://stickwar.io"],
+["Battle Wheels","https://battlewheels.io"]
+];
+
+const container = document.querySelector(".container");
+
+games.forEach(game=>{
+let div = document.createElement("div");
+div.className="game";
+div.innerHTML = `
+<h3>${game[0]}</h3>
+<button onclick="window.open('${game[1]}','_blank')">Mainkan</button>
+`;
+container.appendChild(div);
+});
+</script>
+
+</div>
+
+</body>
+</html>
